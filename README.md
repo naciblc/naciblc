@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=30&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&height=70&lines=Naci+Balc%C4%B1;Siber+G%C3%BCvenlik+%26+Bug+Bounty;Python+ile+g%C3%BCvenlik+ara%C3%A7lar%C4%B1;Zafiyetleri+sade+anlat%C4%B1r%C4%B1m)
+![Header](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=30&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&height=70&lines=Naci+Balc%C4%B1;Siber+G%C3%BCvenlik+%26+Bug+Bounty;Python+ile+g%C3%BCvenlik+ara%C3%A7lar%C4%B1;)
 
 [![logapsec blog](https://img.shields.io/badge/blog-logapsec.com-58A6FF?style=for-the-badge&logo=hugo&logoColor=white)](https://blog.logapsec.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-naciblc-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naciblc)
